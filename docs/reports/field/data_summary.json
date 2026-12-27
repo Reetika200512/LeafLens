@@ -1,0 +1,90 @@
+{
+  "by_label": {
+    "Tomato___Bacterial_spot": {
+      "excluded": 10,
+      "test": 29,
+      "train": 150,
+      "validation": 38
+    },
+    "Tomato___Early_blight": {
+      "excluded": 32,
+      "test": 28,
+      "train": 442,
+      "validation": 110
+    },
+    "Tomato___Late_blight": {
+      "excluded": 20,
+      "test": 29,
+      "train": 139,
+      "validation": 35
+    },
+    "Tomato___Leaf_Mold": {
+      "test": 6,
+      "train": 68,
+      "validation": 17
+    },
+    "Tomato___Leaf_miner": {
+      "excluded": 101,
+      "test": 20,
+      "train": 610,
+      "validation": 153
+    },
+    "Tomato___Magnesium_deficiency": {
+      "excluded": 102,
+      "test": 20,
+      "train": 498,
+      "validation": 124
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "excluded": 9,
+      "test": 11,
+      "train": 105,
+      "validation": 26
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+      "excluded": 18,
+      "test": 20,
+      "train": 157,
+      "validation": 39
+    },
+    "Tomato___Tomato_mosaic_virus": {
+      "test": 10,
+      "train": 35,
+      "validation": 9
+    },
+    "Tomato___healthy": {
+      "excluded": 60,
+      "test": 20,
+      "train": 240,
+      "validation": 60
+    }
+  },
+  "by_source": {
+    "Bangladesh": {
+      "excluded": 332,
+      "test": 138,
+      "train": 2020,
+      "validation": 505
+    },
+    "PlantDoc": {
+      "excluded": 20,
+      "test": 55,
+      "train": 424,
+      "validation": 106
+    }
+  },
+  "cache_sha256": "c5d37f7e90093d9e007cbeed6d3e42364eb25b6dd8e905faf141aa033fd847f0",
+  "classes_sha256": "5df76e4d13d3a1d7abef6762e75c2e676e9984682fbec4dc008114d901cc29cd",
+  "counts": {
+    "excluded": 352,
+    "test": 193,
+    "train": 2444,
+    "validation": 611
+  },
+  "dataset": "field-v1",
+  "manifest_sha256": "599453f2557b58d3f4f6803015d14d3866aeea3ab8324048683ccbb5e625c719",
+  "photos": 3600,
+  "plantdoc_revision": "5467f6012d78d1c446145d5f582da6096f852ae8",
+  "seed": 42,
+  "size": 192
+}

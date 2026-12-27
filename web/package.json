@@ -1,0 +1,30 @@
+{
+  "name": "leaflens-ai",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test:care": "node --experimental-strip-types tests/care.mjs",
+    "preview": "vite preview",
+    "test:demo": "node tests/demo.mjs",
+    "test:farm": "node tests/farm.mjs",
+    "test:camera": "node --experimental-strip-types tests/camera.mjs"
+  },
+  "engines": {
+    "node": "^22.12.0 || >=24.0.0"
+  },
+  "dependencies": {
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "playwright-core": "1.56.1",
+    "typescript": "6.0.3",
+    "vite": "8.0.16"
+  }
+}

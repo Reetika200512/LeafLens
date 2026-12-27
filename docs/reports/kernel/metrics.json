@@ -1,0 +1,299 @@
+{
+  "choice": {
+    "alpha": 0.1,
+    "gamma": 0.5,
+    "macro_f1": 0.6424091190843602
+  },
+  "classes_sha256": "5df76e4d13d3a1d7abef6762e75c2e676e9984682fbec4dc008114d901cc29cd",
+  "embedding_sha256": "99b56bfb5df2987bfa50763be8401e34d9f9bbc94a473cf433053bff041f3b6a",
+  "encoder_sha256": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917",
+  "grid": [
+    {
+      "alpha": 0.1,
+      "gamma": 0.25,
+      "macro_f1": 0.6385759206360959
+    },
+    {
+      "alpha": 0.5,
+      "gamma": 0.25,
+      "macro_f1": 0.6166424910539627
+    },
+    {
+      "alpha": 1.0,
+      "gamma": 0.25,
+      "macro_f1": 0.6001382462906076
+    },
+    {
+      "alpha": 0.1,
+      "gamma": 0.5,
+      "macro_f1": 0.6424091190843602
+    },
+    {
+      "alpha": 0.5,
+      "gamma": 0.5,
+      "macro_f1": 0.627695137407575
+    },
+    {
+      "alpha": 1.0,
+      "gamma": 0.5,
+      "macro_f1": 0.6071925505874997
+    },
+    {
+      "alpha": 0.1,
+      "gamma": 1.0,
+      "macro_f1": 0.628955345918245
+    },
+    {
+      "alpha": 0.5,
+      "gamma": 1.0,
+      "macro_f1": 0.634929863471409
+    },
+    {
+      "alpha": 1.0,
+      "gamma": 1.0,
+      "macro_f1": 0.6144952290036594
+    },
+    {
+      "alpha": 0.1,
+      "gamma": 2.0,
+      "macro_f1": 0.6177880064300395
+    },
+    {
+      "alpha": 0.5,
+      "gamma": 2.0,
+      "macro_f1": 0.6257521564359679
+    },
+    {
+      "alpha": 1.0,
+      "gamma": 2.0,
+      "macro_f1": 0.6097114999703092
+    }
+  ],
+  "hashes": {
+    "kernel.npz": "013582905d7efe22aab4f453d3943e23200709fc0f4df53bbf4750049b730ceb"
+  },
+  "manifest_sha256": "599453f2557b58d3f4f6803015d14d3866aeea3ab8324048683ccbb5e625c719",
+  "size": 192,
+  "temperature": 0.145480075248115,
+  "validation": {
+    "accuracy": 0.6775777414075287,
+    "confusion_matrix_true_by_predicted": [
+      [
+        9,
+        4,
+        4,
+        2,
+        3,
+        4,
+        5,
+        1,
+        1,
+        5
+      ],
+      [
+        1,
+        45,
+        6,
+        1,
+        32,
+        13,
+        4,
+        4,
+        0,
+        4
+      ],
+      [
+        0,
+        4,
+        21,
+        1,
+        8,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        11,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        14,
+        1,
+        0,
+        120,
+        13,
+        0,
+        1,
+        0,
+        4
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        9,
+        110,
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        4,
+        0,
+        1,
+        0,
+        0,
+        0,
+        21,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        5,
+        2,
+        0,
+        25,
+        0,
+        2
+      ],
+      [
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        2,
+        2,
+        0,
+        4,
+        0,
+        47
+      ]
+    ],
+    "correct": 414,
+    "count": 611,
+    "health": {
+      "accepted": 512,
+      "correct": 508,
+      "false_stress": 4,
+      "healthy_calls": 15,
+      "missed_stress": 0,
+      "n": 611,
+      "reviewed": 99,
+      "stress_calls": 497
+    },
+    "label_order": [
+      "Tomato___Bacterial_spot",
+      "Tomato___Early_blight",
+      "Tomato___Late_blight",
+      "Tomato___Leaf_Mold",
+      "Tomato___Leaf_miner",
+      "Tomato___Magnesium_deficiency",
+      "Tomato___Septoria_leaf_spot",
+      "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "Tomato___Tomato_mosaic_virus",
+      "Tomato___healthy"
+    ],
+    "macro_f1": 0.6424091190843602,
+    "per_class": {
+      "Tomato___Bacterial_spot": {
+        "f1-score": 0.3103448275862069,
+        "precision": 0.45,
+        "recall": 0.23684210526315788,
+        "support": 38.0
+      },
+      "Tomato___Early_blight": {
+        "f1-score": 0.47619047619047616,
+        "precision": 0.569620253164557,
+        "recall": 0.4090909090909091,
+        "support": 110.0
+      },
+      "Tomato___Late_blight": {
+        "f1-score": 0.6176470588235294,
+        "precision": 0.6363636363636364,
+        "recall": 0.6,
+        "support": 35.0
+      },
+      "Tomato___Leaf_Mold": {
+        "f1-score": 0.6666666666666666,
+        "precision": 0.6875,
+        "recall": 0.6470588235294118,
+        "support": 17.0
+      },
+      "Tomato___Leaf_miner": {
+        "f1-score": 0.7228915662650602,
+        "precision": 0.6703910614525139,
+        "recall": 0.7843137254901961,
+        "support": 153.0
+      },
+      "Tomato___Magnesium_deficiency": {
+        "f1-score": 0.8148148148148148,
+        "precision": 0.7534246575342466,
+        "recall": 0.8870967741935484,
+        "support": 124.0
+      },
+      "Tomato___Septoria_leaf_spot": {
+        "f1-score": 0.7241379310344828,
+        "precision": 0.65625,
+        "recall": 0.8076923076923077,
+        "support": 26.0
+      },
+      "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+        "f1-score": 0.6666666666666666,
+        "precision": 0.6944444444444444,
+        "recall": 0.6410256410256411,
+        "support": 39.0
+      },
+      "Tomato___Tomato_mosaic_virus": {
+        "f1-score": 0.6666666666666666,
+        "precision": 0.8333333333333334,
+        "recall": 0.5555555555555556,
+        "support": 9.0
+      },
+      "Tomato___healthy": {
+        "f1-score": 0.7580645161290323,
+        "precision": 0.734375,
+        "recall": 0.7833333333333333,
+        "support": 60.0
+      }
+    },
+    "selective": {
+      "accepted": 0,
+      "accepted_accuracy": null,
+      "coverage": 0.0,
+      "threshold": 1.01,
+      "uncertain": 611
+    },
+    "split": "validation"
+  },
+  "version": "tomato-kernel-v2"
+}

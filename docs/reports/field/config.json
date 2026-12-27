@@ -1,0 +1,20 @@
+{
+  "C": 0.01,
+  "architecture": "leaflens_dino",
+  "classes_sha256": "5df76e4d13d3a1d7abef6762e75c2e676e9984682fbec4dc008114d901cc29cd",
+  "classifier": "standardized logistic regression",
+  "embedding_sha256": "99b56bfb5df2987bfa50763be8401e34d9f9bbc94a473cf433053bff041f3b6a",
+  "encoder_sha256": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917",
+  "encoder_url": "https://huggingface.co/Xenova/dinov2-small/resolve/c2bb04a51fab207c420665f1946016107bffc701/onnx/model_quantized.onnx",
+  "input": "EXIF RGB 192 px bilinear, 224 px ImageNet normalization, CLS and patch mean/std",
+  "manifest_sha256": "599453f2557b58d3f4f6803015d14d3866aeea3ab8324048683ccbb5e625c719",
+  "size": 192,
+  "temperature": 1.130455015234275,
+  "validation_macro_f1_by_C": {
+    "0.001": 0.5982270166411485,
+    "0.01": 0.6193214227407517,
+    "0.1": 0.5928627701065311,
+    "1.0": 0.5794415554368026
+  },
+  "version": "tomato-dino-v1"
+}

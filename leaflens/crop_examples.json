@@ -1,0 +1,170 @@
+{
+  "Apple___Apple_scab": {
+    "file": "crop-examples/0.jpg",
+    "sha256": "cc34c72a9d19c74ab2fe86204143856e370d0c981a90382535811b262bb15dda",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Apple___Apple_scab/00075aa8-d81a-4184-8541-b692b78d398a___FREC_Scab%203335.JPG"
+  },
+  "Apple___Black_rot": {
+    "file": "crop-examples/1.jpg",
+    "sha256": "b5e88d0216fc3212facde4c2d50a60757cf325d28f50381f690c07a1cb41b444",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Apple___Black_rot/0090d05d-d797-4c99-abd4-3b9cb323a5fd___JR_FrgE.S%208727.JPG"
+  },
+  "Apple___Cedar_apple_rust": {
+    "file": "crop-examples/2.jpg",
+    "sha256": "f457678638005152406198e087c6c79769e547bc7783371417f385337d4c0a35",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Apple___Cedar_apple_rust/025b2b9a-0ec4-4132-96ac-7f2832d0db4a___FREC_C.Rust%203655.JPG"
+  },
+  "Apple___healthy": {
+    "file": "crop-examples/3.jpg",
+    "sha256": "23eff20e99a15cc76627faffb0a16caa451047a2e060e787fa2ec7131df4f5f9",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Apple___healthy/0055dd26-23a7-4415-ac61-e0b44ebfaf80___RS_HL%205672.JPG"
+  },
+  "Blueberry___healthy": {
+    "file": "crop-examples/4.jpg",
+    "sha256": "8a75d6003172077aef3402529aed2cd68b8a1b9d92d655e54299a632a088a190",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Blueberry___healthy/008c85d0-a954-4127-bd26-861dc8a1e6ff___RS_HL%202431.JPG"
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "file": "crop-examples/5.jpg",
+    "sha256": "a44891610dd4cc1c2aed64554a04eac8fef89928d6ffeb487f385e0f9d416418",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Cherry_%28including_sour%29___Powdery_mildew/00705aa7-5ea2-4419-9440-8ba65e108eb9___FREC_Pwd.M%200267.JPG"
+  },
+  "Cherry_(including_sour)___healthy": {
+    "file": "crop-examples/6.jpg",
+    "sha256": "3dd842c3fade5af436f75f7eef418a81be40f996c5934fb4ebf81d14f632d581",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Cherry_%28including_sour%29___healthy/0008f3d3-2f85-4973-be9a-1b520b8b59fc___JR_HL%204092.JPG"
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "file": "crop-examples/7.jpg",
+    "sha256": "22733317743ff827be0f0e66036e068e8c93cf2f9779a07696cd8cb34a19bd97",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Corn_%28maize%29___Cercospora_leaf_spot%20Gray_leaf_spot/00120a18-ff90-46e4-92fb-2b7a10345bd3___RS_GLSp%209357.JPG"
+  },
+  "Corn_(maize)___Common_rust_": {
+    "file": "crop-examples/8.jpg",
+    "sha256": "c2dca189b2b49c20c92dbf38bcbae8bb4527f1e67d233e5880eb729ae2735946",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Corn_%28maize%29___Common_rust_/RS_Rust%201563.JPG"
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "file": "crop-examples/9.jpg",
+    "sha256": "314ccd5ea9e83c1589f020ee1be6130bdf9a52b1f70a06250b0bcf79f2c22887",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Corn_%28maize%29___Northern_Leaf_Blight/005318c8-a5fa-4420-843b-23bdda7322c2___RS_NLB%203853%20copy.jpg"
+  },
+  "Corn_(maize)___healthy": {
+    "file": "crop-examples/10.jpg",
+    "sha256": "08fead265cb88ae4d4fb05bb9f8ebf4e56d1917b14a60843ed8db75f6344868f",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Corn_%28maize%29___healthy/00031d74-076e-4aef-b040-e068cd3576eb___R.S_HL%208315%20copy%202.jpg"
+  },
+  "Grape___Black_rot": {
+    "file": "crop-examples/11.jpg",
+    "sha256": "1137e31cadf613ae388e40c7d71450df5af579be3ce3acf41605df5ff5283717",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Grape___Black_rot/00090b0f-c140-4e77-8d20-d39f67b75fcc___FAM_B.Rot%200376.JPG"
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "file": "crop-examples/12.jpg",
+    "sha256": "e3e29d917deda00160466fea0a199982b57a97080730a952d5c9c8ac18c68e96",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Grape___Esca_%28Black_Measles%29/0075b632-2e34-4e4f-9697-fe2b332b7ef8___FAM_B.Msls%204399.JPG"
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "file": "crop-examples/13.jpg",
+    "sha256": "8e002077d8f99d3ebedb1a4bc54d5e1db857235a3a335895cc993a8f11961374",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Grape___Leaf_blight_%28Isariopsis_Leaf_Spot%29/0001aa74-bbd7-433b-a900-1dccab39d521___FAM_L.Blight%204508.JPG"
+  },
+  "Grape___healthy": {
+    "file": "crop-examples/14.jpg",
+    "sha256": "44c142553a462047547fac252e8c343e6f1374d4822a09c859c59d02a8bc88f3",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Grape___healthy/00e00912-bf75-4cf8-8b7d-ad64b73bea5f___Mt.N.V_HL%206067.JPG"
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "file": "crop-examples/15.jpg",
+    "sha256": "9ad662d062f6ac5b0f58e6ba58a11dd0a0ea44100e093447af4b89f29fdb4fe4",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Orange___Haunglongbing_%28Citrus_greening%29/00045d08-898c-40df-ada6-e7579637a1f9___UF.Citrus_HLB_Lab%201690.JPG"
+  },
+  "Peach___Bacterial_spot": {
+    "file": "crop-examples/16.jpg",
+    "sha256": "341a70994fefab41b18db1f938ed04723990877bdb395a0766b59af5fbdad506",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Peach___Bacterial_spot/00130039-8425-42e9-9dd9-15aead7271ff___Rut._Bact.S%203421.JPG"
+  },
+  "Peach___healthy": {
+    "file": "crop-examples/17.jpg",
+    "sha256": "623578ae27af416046be2a34f62f5da1091a49e35066023d1ee0fc22051662f7",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Peach___healthy/017d3d86-12bf-4280-8929-10dcd504ac46___Rutg._HL%203671.JPG"
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "file": "crop-examples/18.jpg",
+    "sha256": "a3ff41a119c785e4e37683880c47456ae2a4c27f37538072a08f2103dde2108d",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Pepper%2C_bell___Bacterial_spot/0022d6b7-d47c-4ee2-ae9a-392a53f48647___JR_B.Spot%208964.JPG"
+  },
+  "Pepper,_bell___healthy": {
+    "file": "crop-examples/19.jpg",
+    "sha256": "7338e5c3be02ddfb4fc37336c4d111ecb23dc33860bee59e77defaf563b621d7",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Pepper%2C_bell___healthy/00100ffa-095e-4881-aebf-61fe5af7226e___JR_HL%207886.JPG"
+  },
+  "Potato___Early_blight": {
+    "file": "crop-examples/20.jpg",
+    "sha256": "100079e00ccf046c761599235a1a73db03980fa4847b2a2fe8ea4092bca6bf5c",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Potato___Early_blight/001187a0-57ab-4329-baff-e7246a9edeb0___RS_Early.B%208178.JPG"
+  },
+  "Potato___Late_blight": {
+    "file": "crop-examples/21.jpg",
+    "sha256": "96baa8bba4a2397887e94753a8908e35108a88a1c4715c7eab259a3bfae00b27",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Potato___Late_blight/0051e5e8-d1c4-4a84-bf3a-a426cdad6285___RS_LB%204640.JPG"
+  },
+  "Potato___healthy": {
+    "file": "crop-examples/22.jpg",
+    "sha256": "1c057430715c288100b64ac6136b69f23f8708f92e7e4f0410ac16b110325946",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Potato___healthy/00fc2ee5-729f-4757-8aeb-65c3355874f2___RS_HL%201864.JPG"
+  },
+  "Raspberry___healthy": {
+    "file": "crop-examples/23.jpg",
+    "sha256": "49492c3785d7e41e98b05eb91057b471d5006f5a44b9400c1272d0805f3068a6",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Raspberry___healthy/00a3fc0e-64cc-4e35-ac2f-aef04fda9b22___Mary_HL%209177.JPG"
+  },
+  "Soybean___healthy": {
+    "file": "crop-examples/24.jpg",
+    "sha256": "1d31cbb7b459852ab966e17b80c241e1fc533ae7d23d479f0a36ffd525a4d3a0",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Soybean___healthy/0007ca44-b81d-475c-b8b5-c226a041f020___RS_HL%206331.JPG"
+  },
+  "Squash___Powdery_mildew": {
+    "file": "crop-examples/25.jpg",
+    "sha256": "4d4f618e5a0eac4a871f580abf65b8b169c82ea737744f1748c2db1e6a99b4b5",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Squash___Powdery_mildew/0045a100-36d3-45df-b417-d487d6e07eb4___UMD_Powd.M%200003.JPG"
+  },
+  "Strawberry___Leaf_scorch": {
+    "file": "crop-examples/26.jpg",
+    "sha256": "ced7b1a3b8dea109af205706c92ad984e461780c4400f8eb3856f0a646435bd7",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Strawberry___Leaf_scorch/0024203d-6e4c-490f-b9a8-e5926df0b76e___RS_L.Scorch%200795.JPG"
+  },
+  "Strawberry___healthy": {
+    "file": "crop-examples/27.jpg",
+    "sha256": "8819f3ed96555346077514d7c24b77c7e28f444312e4b774d38aaea0789cc674",
+    "source": "PlantVillage",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Strawberry___healthy/00166615-5e7b-4318-8957-5e50df335ee8___RS_HL%201785.JPG"
+  }
+}

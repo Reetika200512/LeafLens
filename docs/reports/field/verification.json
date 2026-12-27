@@ -1,0 +1,6 @@
+{
+  "checkpoint_sha256": "5702718a1e6c29ba4afc0ac2a4cfadf573011c73bbbcc77df9aae2fbb2342d35",
+  "validation_accuracy": 0.6513911620294599,
+  "validation_count": 611,
+  "validation_loss": 0.947379297224821
+}

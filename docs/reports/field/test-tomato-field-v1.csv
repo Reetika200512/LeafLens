@@ -1,0 +1,11 @@
+actual / predicted,Tomato___Bacterial_spot,Tomato___Early_blight,Tomato___Late_blight,Tomato___Leaf_Mold,Tomato___Leaf_miner,Tomato___Magnesium_deficiency,Tomato___Septoria_leaf_spot,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_mosaic_virus,Tomato___healthy
+Tomato___Bacterial_spot,7,3,1,1,7,0,4,2,0,4
+Tomato___Early_blight,2,15,1,2,5,1,0,1,0,1
+Tomato___Late_blight,1,5,18,1,2,0,0,1,1,0
+Tomato___Leaf_Mold,1,1,1,2,1,0,0,0,0,0
+Tomato___Leaf_miner,0,6,0,0,12,1,0,0,0,1
+Tomato___Magnesium_deficiency,2,2,0,0,3,12,0,0,0,1
+Tomato___Septoria_leaf_spot,2,2,0,1,0,0,5,0,1,0
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,0,4,1,0,1,0,0,12,0,2
+Tomato___Tomato_mosaic_virus,2,1,1,3,0,0,1,0,2,0
+Tomato___healthy,0,0,0,0,1,0,0,1,0,18

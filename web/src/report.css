@@ -1,0 +1,109 @@
+.finished h1 { margin: 13px 0 6px; }
+.report-meta { color: var(--muted); font-size: 14px; }
+.condition, .care, .report-details {
+  font-size: 16px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.condition {
+  background: #eff6ea;
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin-top: 20px;
+}
+.match-line {
+  display: flex; gap: 4px 12px; justify-content: space-between; align-items: baseline;
+  flex-wrap: wrap; padding-bottom: 10px; margin-bottom: 10px; border-bottom: 1px solid #d3e0cb;
+}
+.match-line span { font-size: 14px; color: var(--muted); }
+.match-line b { font-size: 18px; }
+.condition p, .care p { margin-top: 4px; color: #3c594f; }
+.care h2, .report-details h3, .report-details h4 {
+  font: 650 17px/1.4 "Segoe UI", system-ui, sans-serif;
+  letter-spacing: 0;
+  margin: 15px 0 4px;
+}
+.skip-to-checks { display: inline-block; padding-top: 16px; font-size: 15px; font-weight: 600; }
+.report-details {
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: white;
+  padding: clamp(24px, 3.2vw, 44px);
+  margin-top: 22px;
+}
+#nutrition { scroll-margin-top: 20px; }
+.nutrition-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; margin-bottom: 12px; }
+.unassessed {
+  padding: 5px 11px; border-radius: 8px;
+  font-size: 14px; color: #624317; font-weight: 600; background: #fdf5e5;
+}
+#nutrition > p { color: var(--muted); margin-top: 4px; }
+.check-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 20px 0 14px; }
+.check-groups fieldset { padding: 0; border: none; margin: 0; min-width: 0; }
+.check-groups legend { font-size: 17px; font-weight: 650; padding: 0; margin-bottom: 8px; }
+.check-groups label {
+  cursor: pointer; display: flex; align-items: flex-start; gap: 12px;
+  min-height: 48px; padding: 12px 14px; font-size: 15px; line-height: 1.45;
+  border-radius: 10px; margin-bottom: 7px; border: 1px solid var(--line);
+}
+.check-groups input { accent-color: var(--forest); width: 18px; height: 18px; flex-shrink: 0; margin: 2px 0 0; }
+.check-groups label:hover, .check-groups label:has(:checked) { background: #f1f7ec; border-color: #799d78; }
+.check-groups label:has(:focus-visible) { outline: 3px solid #a6531a; outline-offset: 2px; }
+.observations article { margin-top: 14px; border-left: 3px solid #92b07b; padding-left: 16px; }
+.observations article h4 { margin: 0 0 3px; }
+.reported-sign { font-size: 14px; color: var(--muted); margin-bottom: 4px; }
+#nutrition a { display: inline; font-size: 14px; }
+.confirmation { background: #f4f7f1; border-radius: 12px; padding: 18px; margin-top: 18px; }
+.confirmation h3 { margin-top: 0; }
+.report-print {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 12px 18px; padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+.report-print p { flex: 1 1 230px; }
+.report-details .scores-title { font-size: 19px; }
+.report-details .scores { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.report-details .scores li { margin: 0; }
+.report-details .rank { gap: 6px; flex-wrap: wrap; }
+.report-details .feedback { justify-content: flex-start; }
+.report-details .feedback span { margin-right: 8px; }
+@media (max-width: 850px) {
+  .check-groups, .report-details .scores { grid-template-columns: 1fr; gap: 10px; }
+  .report-details { border-radius: 22px; }
+  .check-groups label { padding-inline: 10px; gap: 9px; }
+  .report-print button { flex-grow: 1; }
+}
+@page { size: A4; margin: 14mm 16mm; }
+@media print {
+  :root, body { background: white; color: #173e34; font-size: 10.5pt; print-color-adjust: exact; }
+  .tips, .api, .finished .media, .privacy, .skip-to-checks, .report-print,
+  .check-groups, .screen-only, .feedback, .feedback + p, .scores details, dialog { display: none !important; }
+  .bar, main { width: 100%; max-width: none; padding: 0; }
+  .bar { min-height: 0; margin-bottom: 7pt; }
+  .brand { font-size: 17pt; }
+  .brand img { width: 23pt; }
+  .finished, .finished .panel, .report-details {
+    display: block; background: white; box-shadow: none;
+    border: 0; padding: 0; margin: 0; border-radius: 0; overflow: visible;
+  }
+  .finished .panel { position: relative; padding-top: 10pt; }
+  .finished h1 { font-size: 24pt; margin: 5pt 0 6pt; }
+  .report-meta { position: absolute; top: 9pt; right: 0; font-size: 9pt; }
+  .condition, .care, .report-details, .caution, .rank, .match-line b { font-size: 10.5pt; line-height: 1.35; }
+  .condition, .confirmation, .caution { border-radius: 6pt; padding: 7pt 9pt; margin-top: 6pt; }
+  .match-line { margin-bottom: 4pt; padding-bottom: 4pt; }
+  .match-line span, .unassessed, .reported-sign, .small, #nutrition a { font-size: 9pt; }
+  .care h2, .report-details h3, .report-details h4, .report-details .scores-title {
+    font-size: 11pt; margin: 6pt 0 2pt;
+  }
+  .care p, .condition p, .reported-sign { margin: 2pt 0; }
+  .nutrition-heading { margin: 10pt 0 3pt; }
+  .nutrition-heading h2 { font-size: 17pt; }
+  .observations article { margin-top: 6pt; padding-left: 8pt; break-inside: avoid; }
+  .confirmation h3 { margin-top: 0; }
+  .report-details .scores-title { border-top: 1px solid var(--line); padding-top: 7pt; margin-top: 8pt; }
+  .report-details .scores { display: block; margin: 4pt 0; }
+  .report-details .rank { flex-wrap: nowrap; margin-top: 2pt; }
+  .track { display: none; }
+  .caution, .confirmation, .scores, .condition { break-inside: avoid; }
+  h1, h2, h3 { break-after: avoid; }
+}

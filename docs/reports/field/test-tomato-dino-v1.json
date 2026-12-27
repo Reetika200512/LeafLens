@@ -1,0 +1,843 @@
+{
+  "accuracy": 0.5595854922279793,
+  "checkpoint_sha256": "5702718a1e6c29ba4afc0ac2a4cfadf573011c73bbbcc77df9aae2fbb2342d35",
+  "confusion_matrix_true_by_predicted": [
+    [
+      5,
+      4,
+      0,
+      0,
+      7,
+      5,
+      4,
+      1,
+      0,
+      3
+    ],
+    [
+      0,
+      18,
+      1,
+      0,
+      4,
+      2,
+      2,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      12,
+      11,
+      1,
+      4,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      3,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      12,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      2,
+      17,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      8,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      1,
+      0,
+      4,
+      0,
+      0,
+      13,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      5,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      19
+    ]
+  ],
+  "correct": 108,
+  "count": 193,
+  "label_order": [
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Leaf_miner",
+    "Tomato___Magnesium_deficiency",
+    "Tomato___Septoria_leaf_spot",
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "Tomato___Tomato_mosaic_virus",
+    "Tomato___healthy"
+  ],
+  "macro_f1": 0.5377290080380656,
+  "per_class": {
+    "Tomato___Bacterial_spot": {
+      "f1-score": 0.2631578947368421,
+      "precision": 0.5555555555555556,
+      "recall": 0.1724137931034483,
+      "support": 29.0
+    },
+    "Tomato___Early_blight": {
+      "f1-score": 0.5142857142857142,
+      "precision": 0.42857142857142855,
+      "recall": 0.6428571428571429,
+      "support": 28.0
+    },
+    "Tomato___Late_blight": {
+      "f1-score": 0.5238095238095238,
+      "precision": 0.8461538461538461,
+      "recall": 0.3793103448275862,
+      "support": 29.0
+    },
+    "Tomato___Leaf_Mold": {
+      "f1-score": 0.4,
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "support": 6.0
+    },
+    "Tomato___Leaf_miner": {
+      "f1-score": 0.43636363636363634,
+      "precision": 0.34285714285714286,
+      "recall": 0.6,
+      "support": 20.0
+    },
+    "Tomato___Magnesium_deficiency": {
+      "f1-score": 0.7083333333333334,
+      "precision": 0.6071428571428571,
+      "recall": 0.85,
+      "support": 20.0
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "f1-score": 0.5714285714285714,
+      "precision": 0.47058823529411764,
+      "recall": 0.7272727272727273,
+      "support": 11.0
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+      "f1-score": 0.7428571428571429,
+      "precision": 0.8666666666666667,
+      "recall": 0.65,
+      "support": 20.0
+    },
+    "Tomato___Tomato_mosaic_virus": {
+      "f1-score": 0.3333333333333333,
+      "precision": 1.0,
+      "recall": 0.2,
+      "support": 10.0
+    },
+    "Tomato___healthy": {
+      "f1-score": 0.8837209302325582,
+      "precision": 0.8260869565217391,
+      "recall": 0.95,
+      "support": 20.0
+    }
+  },
+  "selective": {
+    "accepted": 0,
+    "accepted_accuracy": null,
+    "coverage": 0.0,
+    "threshold": 1.01,
+    "uncertain": 193
+  },
+  "split": "test",
+  "subsets": {
+    "Bangladesh": {
+      "accuracy": 0.5652173913043478,
+      "confusion_matrix_true_by_predicted": [
+        [
+          2,
+          2,
+          0,
+          0,
+          7,
+          5,
+          0,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          12,
+          0,
+          0,
+          4,
+          2,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          12,
+          3,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          12,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          17,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          4,
+          0,
+          0,
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          19
+        ]
+      ],
+      "correct": 78,
+      "count": 138,
+      "label_order": [
+        "Tomato___Bacterial_spot",
+        "Tomato___Early_blight",
+        "Tomato___Late_blight",
+        "Tomato___Leaf_Mold",
+        "Tomato___Leaf_miner",
+        "Tomato___Magnesium_deficiency",
+        "Tomato___Septoria_leaf_spot",
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "Tomato___Tomato_mosaic_virus",
+        "Tomato___healthy"
+      ],
+      "macro_f1": 0.5274239719537592,
+      "per_class": {
+        "Tomato___Bacterial_spot": {
+          "f1-score": 0.18181818181818182,
+          "precision": 1.0,
+          "recall": 0.1,
+          "support": 20.0
+        },
+        "Tomato___Early_blight": {
+          "f1-score": 0.46153846153846156,
+          "precision": 0.36363636363636365,
+          "recall": 0.631578947368421,
+          "support": 19.0
+        },
+        "Tomato___Late_blight": {
+          "f1-score": 0.2608695652173913,
+          "precision": 0.75,
+          "recall": 0.15789473684210525,
+          "support": 19.0
+        },
+        "Tomato___Leaf_Mold": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 0.0
+        },
+        "Tomato___Leaf_miner": {
+          "f1-score": 0.4528301886792453,
+          "precision": 0.36363636363636365,
+          "recall": 0.6,
+          "support": 20.0
+        },
+        "Tomato___Magnesium_deficiency": {
+          "f1-score": 0.7083333333333334,
+          "precision": 0.6071428571428571,
+          "recall": 0.85,
+          "support": 20.0
+        },
+        "Tomato___Septoria_leaf_spot": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 0.0
+        },
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+          "f1-score": 0.7428571428571429,
+          "precision": 0.8666666666666667,
+          "recall": 0.65,
+          "support": 20.0
+        },
+        "Tomato___Tomato_mosaic_virus": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 0.0
+        },
+        "Tomato___healthy": {
+          "f1-score": 0.8837209302325582,
+          "precision": 0.8260869565217391,
+          "recall": 0.95,
+          "support": 20.0
+        }
+      },
+      "selective": {
+        "accepted": 0,
+        "accepted_accuracy": null,
+        "coverage": 0.0,
+        "threshold": 1.01,
+        "uncertain": 138
+      },
+      "split": "test"
+    },
+    "Bangladesh_original_labels": {
+      "accuracy": 0.5,
+      "confusion_matrix_true_by_predicted": [
+        [
+          2,
+          2,
+          0,
+          0,
+          7,
+          5,
+          0,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          12,
+          0,
+          0,
+          4,
+          2,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          12,
+          3,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          4,
+          0,
+          0,
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          19
+        ]
+      ],
+      "correct": 49,
+      "count": 98,
+      "label_order": [
+        "Tomato___Bacterial_spot",
+        "Tomato___Early_blight",
+        "Tomato___Late_blight",
+        "Tomato___Leaf_Mold",
+        "Tomato___Leaf_miner",
+        "Tomato___Magnesium_deficiency",
+        "Tomato___Septoria_leaf_spot",
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "Tomato___Tomato_mosaic_virus",
+        "Tomato___healthy"
+      ],
+      "macro_f1": 0.5159808235995229,
+      "per_class": {
+        "Tomato___Bacterial_spot": {
+          "f1-score": 0.18181818181818182,
+          "precision": 1.0,
+          "recall": 0.1,
+          "support": 20.0
+        },
+        "Tomato___Early_blight": {
+          "f1-score": 0.5106382978723404,
+          "precision": 0.42857142857142855,
+          "recall": 0.631578947368421,
+          "support": 19.0
+        },
+        "Tomato___Late_blight": {
+          "f1-score": 0.2608695652173913,
+          "precision": 0.75,
+          "recall": 0.15789473684210525,
+          "support": 19.0
+        },
+        "Tomato___Leaf_Mold": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 0.0
+        },
+        "Tomato___Leaf_miner": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 0.0
+        },
+        "Tomato___Magnesium_deficiency": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 0.0
+        },
+        "Tomato___Septoria_leaf_spot": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 0.0
+        },
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+          "f1-score": 0.7428571428571429,
+          "precision": 0.8666666666666667,
+          "recall": 0.65,
+          "support": 20.0
+        },
+        "Tomato___Tomato_mosaic_virus": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 0.0
+        },
+        "Tomato___healthy": {
+          "f1-score": 0.8837209302325582,
+          "precision": 0.8260869565217391,
+          "recall": 0.95,
+          "support": 20.0
+        }
+      },
+      "selective": {
+        "accepted": 0,
+        "accepted_accuracy": null,
+        "coverage": 0.0,
+        "threshold": 1.01,
+        "uncertain": 98
+      },
+      "split": "test"
+    },
+    "PlantDoc": {
+      "accuracy": 0.5454545454545454,
+      "confusion_matrix_true_by_predicted": [
+        [
+          3,
+          2,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          3,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          5,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "correct": 30,
+      "count": 55,
+      "label_order": [
+        "Tomato___Bacterial_spot",
+        "Tomato___Early_blight",
+        "Tomato___Late_blight",
+        "Tomato___Leaf_Mold",
+        "Tomato___Leaf_miner",
+        "Tomato___Magnesium_deficiency",
+        "Tomato___Septoria_leaf_spot",
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "Tomato___Tomato_mosaic_virus",
+        "Tomato___healthy"
+      ],
+      "macro_f1": 0.531422305764411,
+      "per_class": {
+        "Tomato___Bacterial_spot": {
+          "f1-score": 0.375,
+          "precision": 0.42857142857142855,
+          "recall": 0.3333333333333333,
+          "support": 9.0
+        },
+        "Tomato___Early_blight": {
+          "f1-score": 0.6666666666666666,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "support": 9.0
+        },
+        "Tomato___Late_blight": {
+          "f1-score": 0.8421052631578947,
+          "precision": 0.8888888888888888,
+          "recall": 0.8,
+          "support": 10.0
+        },
+        "Tomato___Leaf_Mold": {
+          "f1-score": 0.4,
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "support": 6.0
+        },
+        "Tomato___Leaf_miner": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 0.0
+        },
+        "Tomato___Magnesium_deficiency": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 0.0
+        },
+        "Tomato___Septoria_leaf_spot": {
+          "f1-score": 0.5714285714285714,
+          "precision": 0.47058823529411764,
+          "recall": 0.7272727272727273,
+          "support": 11.0
+        },
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 0.0
+        },
+        "Tomato___Tomato_mosaic_virus": {
+          "f1-score": 0.3333333333333333,
+          "precision": 1.0,
+          "recall": 0.2,
+          "support": 10.0
+        },
+        "Tomato___healthy": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 0.0
+        }
+      },
+      "selective": {
+        "accepted": 0,
+        "accepted_accuracy": null,
+        "coverage": 0.0,
+        "threshold": 1.01,
+        "uncertain": 55
+      },
+      "split": "test"
+    }
+  }
+}

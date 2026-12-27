@@ -1,0 +1,41 @@
+# Machine-specific configuration and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Python and test output
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Frontend build and dependency cache
+node_modules/
+dist/
+*.tsbuildinfo
+*.log
+
+# Keep images, local experiments and trained weights out of source control.
+/data/
+/uploads/
+/artifacts/
+/runs/
+*.keras
+*.onnx
+*.h5
+*.ckpt*
+*.tflite
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic

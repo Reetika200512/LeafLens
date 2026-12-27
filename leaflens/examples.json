@@ -1,0 +1,62 @@
+{
+  "Tomato___Bacterial_spot": {
+    "file": "PlantVillage/raw/color/Tomato___Bacterial_spot/03aa14e9-9ee4-4ba2-819d-effb3d1ba398___GCREC_Bact.Sp 5801.JPG",
+    "sha256": "87306b6203cfb396ff888119b6e29d28adf90fe5bdc9cd814f7b1f6cff42a919",
+    "source": "PlantVillage"
+  },
+  "Tomato___Early_blight": {
+    "file": "PlantVillage/raw/color/Tomato___Early_blight/01861c93-ea8b-4820-aaa8-cc6003b3e75b___RS_Erly.B 7855.JPG",
+    "sha256": "4874a009e40ec9aefc031e89b61d8f070c7c9df8ef7c65fb21bc43e7e1e1be75",
+    "source": "PlantVillage"
+  },
+  "Tomato___Late_blight": {
+    "file": "PlantVillage/raw/color/Tomato___Late_blight/0003faa8-4b27-4c65-bf42-6d9e352ca1a5___RS_Late.B 4946.JPG",
+    "sha256": "355d9ed5d0212dfc72eeda78118c55966febe086b60ff46fd7702766e92827d3",
+    "source": "PlantVillage"
+  },
+  "Tomato___Leaf_Mold": {
+    "file": "PlantVillage/raw/color/Tomato___Leaf_Mold/0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.JPG",
+    "sha256": "3faf3c8111a86a9eda152557f27390bc2de0cf576a4a34806b63cc9af02846ed",
+    "source": "PlantVillage"
+  },
+  "Tomato___Leaf_miner": {
+    "file": "tomato-field-v2/010c0689-f2de-4e49-a523-6273c8b01c56.jpg",
+    "sha256": "d3c60ff482d15c0ffad7c9295b6dd7ef5c56b45b880a52441f7bd7d295743adf",
+    "source": "Bangladesh"
+  },
+  "Tomato___Magnesium_deficiency": {
+    "file": "tomato-field-v2/00398829-f3e4-4ff1-9ae8-0372d10dd614.jpg",
+    "sha256": "c477eacf1ae03387ee98153a77e168b48d5899190a246247e52915d60b6fbdd2",
+    "source": "Bangladesh"
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "file": "PlantVillage/raw/color/Tomato___Septoria_leaf_spot/009bb542-f0c0-40f2-98a7-f547c5adec45___Matt.S_CG 1355.JPG",
+    "sha256": "9977e23eec096602f38e142e35408250bf9b2fe5ae7ea0175f2f7785d2094c9f",
+    "source": "PlantVillage"
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "file": "PlantVillage/raw/color/Tomato___Spider_mites Two-spotted_spider_mite/01854aac-d409-4136-b885-3df6943cc349___Com.G_SpM_FL 1374.JPG",
+    "sha256": "56d4300b21608a070a1365a0a0447ab6a0fa0d8d400434ac7ad01bcc206f9a8f",
+    "source": "PlantVillage"
+  },
+  "Tomato___Target_Spot": {
+    "file": "PlantVillage/raw/color/Tomato___Target_Spot/0197df47-a9cb-4b6c-b72c-ac0e9af6d135___Com.G_TgS_FL 0779.JPG",
+    "sha256": "8545ff7b5bc1960ed98dd5b611990c703763f9757b86baf8c1177d0d36cc9677",
+    "source": "PlantVillage"
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "file": "PlantVillage/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/006c18c6-2486-412b-8113-956819390392___YLCV_NREC 2629.JPG",
+    "sha256": "2eb5da2f7824f30d731ea3fd66fb77c88ccd2afe002bd27fabbc03bc00789cbe",
+    "source": "PlantVillage"
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "file": "PlantVillage/raw/color/Tomato___Tomato_mosaic_virus/0fefaaee-79e4-45a6-8606-5a4ab1ea43a2___PSU_CG 2398.JPG",
+    "sha256": "d0f3a21fd34c61f096eb0201f411b48d531b81a6fda2ef0de9b4dc7919118013",
+    "source": "PlantVillage"
+  },
+  "Tomato___healthy": {
+    "file": "PlantVillage/raw/color/Tomato___healthy/000146ff-92a4-4db6-90ad-8fce2ae4fddd___GH_HL Leaf 259.1.JPG",
+    "sha256": "a294299b0518a50ebc275c0ec4519b022cab8b34735039f6c2a089a911f6964e",
+    "source": "PlantVillage"
+  }
+}
