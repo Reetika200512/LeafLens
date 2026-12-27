@@ -1,11 +1,13 @@
 import { createContext, useContext, useState } from "react";
+import {examplePath} from "./service";
 import { crops, species, cropName, useText, safety, type Translate } from "./lang";
 
 export type Condition = {
   label: string; name: string; note: string; cause: string; manage: string; prevent: string;
   source: string; url: string; example?: string;
 };
-export type Catalog = {available: boolean; labels: string[]; images: string[]; tomato: Condition[]};
+export type Catalog = {available: boolean; labels: string[]; images: string[]; tomato: Condition[];
+  photos?:Record<string,string>;samples?:Record<string,{label:string;url:string}>};
 export const Library = createContext<Catalog>({available:false, labels:[], images:[], tomato:[]});
 
 // Indices use the pinned MobileNet class order. The last two are field-only tomato labels.
@@ -109,7 +111,7 @@ export function Examples({label}:{label:string}) {
     const item=describe(lib,l,t);
     const pv=item.example==="PlantVillage";
     return item.example ? <figure key={l}>
-      <img loading="lazy" src={"/example/"+encodeURIComponent(l)} alt={item.name}/>
+      <img loading="lazy" src={examplePath(l,lib)} alt={item.name}/>
       <figcaption><b>{item.name}</b><br/>
         <a href={pv?"https://github.com/spMohanty/PlantVillage-Dataset":"https://doi.org/10.17632/jttrv2w27r.2"} target="_blank" rel="noreferrer">{pv?"PlantVillage · Hughes & Salathé":"Rachin & Likhon"}</a>
         {" · "}<a href={pv?"https://creativecommons.org/licenses/by-sa/3.0/":"https://creativecommons.org/licenses/by/4.0/"} target="_blank" rel="noreferrer">{pv?"CC BY-SA 3.0":"CC BY 4.0"}</a>

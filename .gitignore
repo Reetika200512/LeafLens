@@ -39,3 +39,6 @@ dist/
 *.png
 *.webp
 *.heic
+!web/public/leaf/
+!web/public/leaf/**
+!web/public/notices.txt

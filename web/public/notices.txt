@@ -1,0 +1,57 @@
+Tomato Leaf Disease Classification Dataset v2. Nure Alam Siddiki Rachin and Nasim Mahmud Likhon (2025). https://doi.org/10.17632/jttrv2w27r.2
+PlantDoc, Singh et al. (2020). https://doi.org/10.1145/3371158.3371196
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Renamed, filtered and resized for local training. Frozen DINOv2-small, Meta AI, ONNX conversion by Xenova. https://huggingface.co/facebook/dinov2-small
+https://huggingface.co/Xenova/dinov2-small/resolve/c2bb04a51fab207c420665f1946016107bffc701/onnx/model_quantized.onnx
+
+
+PlantVillage | Tomato colour photographs
+Retrieved 2026-12-24T01:34:08+05:30
+Source https://github.com/spMohanty/PlantVillage-Dataset/tree/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color
+Revision 7f7ecc7e1eaca78107e3affe7cb5abd9427e139a
+Selection raw/color/Tomato___*/ from the source. Original names and image contents unchanged.
+18,160 files in 10 source folders, 287,949,515 bytes.
+Each downloaded file matched the source Git blob ID at the specified revision.
+SHA-256 of the sorted sequence of UTF-8 relative paths, NUL and raw file SHA-256 digests
+afa815a0c0d99f15bce7d4217bc25b265d9e88db40c1f7fa2ea0c83f6fa9ff0e
+
+PlantVillage dataset by David P. Hughes and Marcel Salathe (2015)
+https://arxiv.org/abs/1511.08060
+Image repository by Sharada P. Mohanty, David P. Hughes and Marcel Salathe (2016)
+https://doi.org/10.3389/fpls.2016.01419
+Dataset card https://huggingface.co/datasets/mohanty/PlantVillage
+License Creative Commons Attribution-ShareAlike 3.0 Unported
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Derived model trained locally using the tomato colour images of PlantVillage.
+Images resized to 64 x 64. Training used random flips and transposes.
+Model license CC BY-SA 3.0 Unported.
+
+
+PlantVillage labels and photographs by Hughes and Salathé, CC BY-SA 3.0, https://github.com/spMohanty/PlantVillage-Dataset
+
+MobileNetV2 by linkanjarad, ONNX Community conversion https://huggingface.co/onnx-community/mobilenet_v2_1.0_224-plant-disease-identification-ONNX
+
+ONNX Runtime Web https://github.com/microsoft/onnxruntime
+
+MIT License
+
+Copyright (c) Microsoft Corporation
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

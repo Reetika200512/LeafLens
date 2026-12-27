@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useText } from "./lang";
+import {appRequest,hosted} from "./service";
 
 export type Status = "checking" | "online" | "offline" | "unready";
 
@@ -15,7 +16,7 @@ export function ApiStatus({ onStatus, onModels }: {
     const controller = new AbortController();
     async function check() {
       try {
-        const response = await fetch("/health", {
+        const response = await appRequest("/health", {
           signal: AbortSignal.any([controller.signal, AbortSignal.timeout(5000)]),
           cache: "no-store",
         });
@@ -28,7 +29,7 @@ export function ApiStatus({ onStatus, onModels }: {
       }
     }
     void check();
-    const timer = window.setInterval(check, 30000);
+    const timer = hosted?undefined:window.setInterval(check, 30000);
     return () => {
       controller.abort();
       window.clearInterval(timer);

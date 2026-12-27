@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
+    "build:hosted": "tsc --noEmit && vite build --mode hosted",
     "test:care": "node --experimental-strip-types tests/care.mjs",
     "preview": "vite preview",
     "test:demo": "node tests/demo.mjs",
@@ -16,6 +17,7 @@
     "node": "^22.12.0 || >=24.0.0"
   },
   "dependencies": {
+    "onnxruntime-web": "1.23.2",
     "react": "19.2.7",
     "react-dom": "19.2.7"
   },

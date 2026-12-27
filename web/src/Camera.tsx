@@ -5,6 +5,7 @@ import { canRank, matchesFor, type Ranking } from "./CropReport";
 import type { Analysis } from "./Results";
 import { frameFrom, inspectFrame, nextReading, photograph, type Reading } from "./scan";
 import "./camera.css";
+import {appRequest,hosted} from "./service";
 
 const messages = {
   opening:"Opening camera…|कैमरा खुल रहा है…|కెమెరా తెరుస్తోంది…",
@@ -18,7 +19,7 @@ const messages = {
   mixed:"Matches changed. Hold still or try a plain background.|मिलान बदल रहा है। स्थिर रखें या सादी पृष्ठभूमि लें।|పోలికలు మారాయి. కదలకుండా లేదా సాదా నేపథ్యంతో ప్రయత్నించండి.",
   weak:"No clear match. Try a closer angle or capture a photo for comparison.|स्पष्ट मिलान नहीं। पास से लें या तुलना के लिए फोटो खींचें।|స్పష్టమైన పోలిక లేదు. దగ్గరగా తీయండి లేదా పోల్చడానికి ఫోటో తీయండి.",
   single:"Only one reference for this crop. Capture a photo to compare.|इस फसल का एक वर्ग है। तुलना के लिए फोटो लें।|ఈ పంటకు ఒకే వర్గం. పోల్చడానికి ఫోటో తీయండి.",
-  failed:"Check your local server or use Capture photo.|स्थानीय सर्वर जाँचें या फोटो लें।|స్థానిక సర్వర్ చూడండి లేదా ఫోటో తీయండి.",
+  failed:"Check the connection or use Capture photo.|कनेक्शन जाँचें या फोटो लें।|కనెక్షన్ చూడండి లేదా ఫోటో తీయండి.",
   unavailable:"Camera unavailable. Allow camera access, close other camera apps, or choose a photo.|कैमरा उपलब्ध नहीं। अनुमति दें, दूसरे कैमरा ऐप बंद करें या फोटो चुनें।|కెమెరా అందుబాటులో లేదు. అనుమతించండి, ఇతర కెమెరా యాప్‌లు మూసివేయండి లేదా ఫోటో ఎంచుకోండి.",
   paused:"Camera off|कैमरा बंद|కెమెరా ఆఫ్",
   manual:"Fit the whole leaf inside the square.|पूरी पत्ती चौकोर सीमा में रखें।|పూర్తి ఆకును చతురస్రంలో ఉంచండి.",
@@ -63,7 +64,7 @@ export function Camera(props:Props) {
       <h2 id="camera-title">{t("Live camera|लाइव कैमरा|లైవ్ కెమెరా")}</h2>
       <button className="close-camera" aria-label={t("Close camera|कैमरा बंद करें|కెమెరా మూసివేయండి")} onClick={props.onClose}>×</button>
     </div>
-    <p className="small">{t("Centre one leaf. Frames are checked on this computer only.|एक पत्ती बीच में रखें। जाँच इसी कंप्यूटर पर होती है।|ఒక ఆకును మధ్యలో ఉంచండి. ఈ కంప్యూటర్‌లోనే తనిఖీ జరుగుతుంది.")}</p>
+    <p className="small">{t("Centre one leaf. Frames are checked on this device only.|एक पत्ती बीच में रखें। जाँच इसी डिवाइस पर होती है।|ఒక ఆకును మధ్యలో ఉంచండి. ఈ పరికరంలోనే తనిఖీ జరుగుతుంది.")} {hosted&&t("The first scan downloads the model.|पहली जाँच पर मॉडल डाउनलोड होता है।|మొదటి స్కానులో మోడల్ డౌన్‌లోడ్ అవుతుంది.")}</p>
     <div className="cam-options">
       {props.fieldAvailable&&lib.available&&<select aria-label={t("Camera model|कैमरा मॉडल|కెమెరా మోడల్")} value={field?"field":"auto"}
         onChange={e=>setField(e.target.value==="field")}>
@@ -154,8 +155,8 @@ function Feed({device,setDevices,field,live,onPhoto,onScan,pause,restart}:FeedPr
         if(signal.aborted)return;
         const data=new FormData();
         data.append("file",file);
-        const response=await fetch(field?"/predict?explain=false&mode=default":"/identify",{
-          method:"POST",body:data,signal:AbortSignal.any([signal,AbortSignal.timeout(12000)])
+        const response=await appRequest(field?"/predict?explain=false&mode=default":"/identify",{
+          method:"POST",body:data,signal:AbortSignal.any([signal,AbortSignal.timeout(hosted?120000:12000)])
         });
         if(signal.aborted)return;
         if(response.status===422){reset("framing");schedule(800);return}

@@ -2,6 +2,7 @@ import {useContext, useEffect, useState} from "react";
 import {Library,describe,Examples,Management} from "./FieldGuide";
 import {cropName,offline,saveText,useText} from "./lang";
 import {jsonRequest} from "./Weather";
+import {hosted} from "./service";
 
 type Note={time:number;status:number;text:string};
 type Case={id:string;plant:string;label:string;model:string;notes:Note[]};
@@ -95,7 +96,7 @@ export function Community({draft,setDraft}:{draft:string;setDraft:(text:string)=
       <a href="https://www.plantix.net/en/" target="_blank" rel="noreferrer">{t("Find the Plantix community in their app|Plantix ऐप में समुदाय खोजें|Plantix యాప్‌లో సమాజం చూడండి")} ↗</a>
     </div>
     <h3 id="compose">{t("Local discussion board|स्थानीय चर्चा|స్థానిక చర్చ")}</h3>
-    <p>{t("Posts stay on this computer, visible to anyone using this server. Replies are unverified. Nothing goes to external experts automatically.|पोस्ट इसी कंप्यूटर पर सहेजी जाती हैं और सर्वर के सभी उपयोगकर्ता देख सकते हैं। उत्तर अप्रमाणित हैं। विशेषज्ञ को कुछ नहीं भेजा जाता।|ఈ కంప్యూటర్‌లో భద్రపరిచిన పోస్టులు సర్వర్ వాడే అందరికీ కనిపిస్తాయి. జవాబులు ధృవీకరించలేదు. నిపుణులకు ఏమీ పంపబడదు.")}</p>
+    <p>{hosted?t("Posts and replies stay in this browser. Copy your question to share it with an adviser.|पोस्ट और जवाब इसी ब्राउज़र में रहते हैं। विशेषज्ञ से पूछने के लिए प्रश्न कॉपी करें।|పోస్టులు, జవాబులు ఈ బ్రౌజర్‌లో మాత్రమే ఉంటాయి. నిపుణుడికి పంపడానికి ప్రశ్న కాపీ చేయండి."):t("Posts stay on this computer, visible to anyone using this server. Replies are unverified. Nothing goes to external experts automatically.|पोस्ट इसी कंप्यूटर पर सहेजी जाती हैं और सर्वर के सभी उपयोगकर्ता देख सकते हैं। उत्तर अप्रमाणित हैं। विशेषज्ञ को कुछ नहीं भेजा जाता।|ఈ కంప్యూటర్‌లో భద్రపరిచిన పోస్టులు సర్వర్ వాడే అందరికీ కనిపిస్తాయి. జవాబులు ధృవీకరించలేదు. నిపుణులకు ఏమీ పంపబడదు.")}</p>
     {parent&&<button onClick={()=>setParent(null)}>{t("Replying to|उत्तर|సమాధానం")} #{parent} ×</button>}
     <input placeholder={t("Display name|नाम|పేరు")} maxLength={40} value={author} onChange={e=>setAuthor(e.target.value)}/>
     <textarea rows={4} maxLength={900} placeholder={t("Describe symptoms and timing|लक्षण और समय लिखें|లక్షణాలు, సమయం రాయండి")} value={draft} onChange={e=>{setDraft(e.target.value);setCopied(false)}}/>

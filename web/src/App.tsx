@@ -5,6 +5,7 @@ import { Actions } from "./Actions";
 import { Matches, ReportDetails, Results, type Analysis } from "./Results";
 import { Library, FieldGuide, describe, PestCheck, type Catalog } from "./FieldGuide";
 import { Planner } from "./Planner";
+import {appRequest,browserOverlay,examplePath,hosted,samplePath} from "./service";
 
 const maxBytes = 8 * 1024 * 1024;
 const maxPixels = 16_000_000;
@@ -57,7 +58,7 @@ export function App(){
     const ctrl=new AbortController();
     async function loadLibrary(){
       try{
-        const response=await fetch("/catalog",{signal:AbortSignal.any([ctrl.signal,AbortSignal.timeout(8000)])});
+        const response=await appRequest("/catalog",{signal:AbortSignal.any([ctrl.signal,AbortSignal.timeout(8000)])});
         if(!response.ok)throw Error();
         const data=await response.json();
         if(!ctrl.signal.aborted)setLib(data);
@@ -104,7 +105,24 @@ function Dashboard({setLang}:{setLang:(v:number)=>void}){
 
   const mode=studio&&models.studio?"studio":"default";
   const field=models.field&&mode==="default";
-  const sampleUrl="/sample?mode=default";
+  const sampleUrl=samplePath(lib);
+  const mapController=useRef<AbortController|null>(null);
+  const [mapping,setMapping]=useState(false);
+  const [mapError,setMapError]=useState(false);
+  async function toggleMap(){
+    if(!hosted||result?.heatmap){setOverlay(!overlay);return}
+    if(!photo||!result)return;
+    if(mapping){mapController.current?.abort();return}
+    const control=new AbortController();
+    mapController.current=control;
+    setMapping(true);
+    setMapError(false);
+    try{
+      const heatmap=await browserOverlay(photo,result.field,result.candidates[0].label,control.signal);
+      if(!control.signal.aborted){setResult({...result,heatmap});setOverlay(true)}
+    }catch{if(!control.signal.aborted)setMapError(true)}
+    finally{if(mapController.current===control)setMapping(false)}
+  }
   const checking=page===0;
   const useMulti=auto&&lib.available&&!sample;
   const ready=status==="online" || (lib.available&&status==="unready"&&useMulti);
@@ -129,6 +147,7 @@ function Dashboard({setLang}:{setLang:(v:number)=>void}){
   }, [finished]);
 
   function selectPhoto(file: File | null, isSample = false) {
+    mapController.current?.abort();setMapping(false);setMapError(false);
     setSampleLabel("");
     setReference("");
     setPreview("");
@@ -176,12 +195,14 @@ function Dashboard({setLang}:{setLang:(v:number)=>void}){
   async function request(action: "sample" | "analyze", label="") {
     const controller = new AbortController();
     pending.current = controller;
-    const signal = AbortSignal.any([controller.signal, AbortSignal.timeout(30000)]);
-    setBusy(t("Working…|जाँच जारी…|పరిశీలిస్తున్నాం…"));
+    const signal = AbortSignal.any([controller.signal, AbortSignal.timeout(hosted?120000:30000)]);
+    setBusy(hosted&&action==="analyze"?t("Running on this device. First use downloads the model…|पहली बार मॉडल डाउनलोड होता है…|మొదటిసారి మోడల్ డౌన్‌లోడ్ అవుతుంది…"):t("Working…|जाँच जारी…|పరిశీలిస్తున్నాం…"));
     setError("");
     try {
       if (action === "sample") {
-        const response = await fetch(label?"/example/"+encodeURIComponent(label):sampleUrl, { signal });
+        const url=label?examplePath(label,lib):sampleUrl;
+        if(!url)throw Error();
+        const response = await appRequest(url, { signal });
         if (!response.ok) throw new Error();
         const blob = await response.blob();
         if (!signal.aborted) {
@@ -192,7 +213,7 @@ function Dashboard({setLang}:{setLang:(v:number)=>void}){
       } else if (photo) {
         const data = new FormData();
         data.append("file", photo, photo.type === "image/png" ? "leaf.png" : "leaf.jpg");
-        const response = await fetch(useMulti?"/identify":"/predict?explain=true&mode=" + mode, { method: "POST", body: data, signal });
+        const response = await appRequest(useMulti?"/identify":"/predict?explain=true&mode=" + mode, { method: "POST", body: data, signal });
         const body = await response.json();
         if (signal.aborted) return;
         if (!response.ok) {
@@ -208,7 +229,7 @@ function Dashboard({setLang}:{setLang:(v:number)=>void}){
     } catch {
       if (!controller.signal.aborted) {
         setError(action === "sample" ? "Sample unavailable. Choose a photo instead."
-          : "Analysis was interrupted. Check the local server and try again.");
+          : hosted?"Analysis was interrupted. Check your connection and retry in an up-to-date browser.":"Analysis was interrupted. Check the local server and try again.");
       }
     } finally {
       if (pending.current === controller) {
@@ -283,7 +304,7 @@ function Dashboard({setLang}:{setLang:(v:number)=>void}){
               </>}
               <p id="limits">JPG / PNG · ≤ 8 MiB · ≤ 16 MP</p>
               {error&&<p role="alert">{lang?t("Check the photo and connection. Try a clear leaf in daylight.|फोटो और कनेक्शन जाँचें। दिन में साफ पत्ती लें।|ఫోటో, కనెక్షన్ చూడండి. పగటి వెలుగులో మళ్ళీ ప్రయత్నించండి."):error}</p>}
-              {status==="online"&&!photo&&!busy&&<button className="sample" onClick={()=>void request("sample")}>
+              {status==="online"&&sampleUrl&&!photo&&!busy&&<button className="sample" onClick={()=>void request("sample")}>
                 <img src={sampleUrl} alt="" width="56" height="56"/>
                 <span>{t("Try a sample leaf|उदाहरण आज़माएँ|నమూనా ప్రయత్నించండి")}<small>{cropName("Tomato",t)} · {field?"Bangladesh":"PlantVillage"}</small></span><Icon name="arrow"/>
               </button>}
@@ -298,10 +319,11 @@ function Dashboard({setLang}:{setLang:(v:number)=>void}){
                 <img className="botanical" src="/tomato.svg" alt=""/>}
               {overlay&&result?.heatmap&&<img className="overlay" src={result.heatmap} alt="Heatmap"/>}
             </div>
-            {result?.heatmap&&<div className="tools heat-controls">
-              <button className="secondary" aria-pressed={overlay} onClick={()=>setOverlay(!overlay)}>
-                <Icon name="scan"/>{overlay?t("Hide heatmap|हीटमैप हटाएँ|హీట్‌మ్యాప్ దాచండి"):t("Show heatmap|हीटमैप दिखाएँ|హీట్‌మ్యాప్ చూడండి")}
+            {result&&(hosted||result.heatmap)&&<div className="tools heat-controls">
+              <button className="secondary" aria-pressed={overlay} onClick={()=>void toggleMap()}>
+                <Icon name="scan"/>{mapping?t("Cancel heatmap|रद्द करें|రద్దు"):overlay?t("Hide heatmap|हीटमैप हटाएँ|హీట్‌మ్యాప్ దాచండి"):t("Show heatmap|हीटमैप दिखाएँ|హీట్‌మ్యాప్ చూడండి")}
               </button>
+              {mapError&&<p role="status">{t("Heatmap unavailable for this image.|हीटमैप उपलब्ध नहीं।|హీట్‌మ్యాప్ అందుబాటులో లేదు.")}</p>}
               <p className="small">{t("Red and orange show model influence only. The map cannot locate disease.|लाल और नारंगी मॉडल पर प्रभाव दिखाते हैं। रोग की जगह तय नहीं होती।|ఎరుపు, నారింజ మోడల్‌పై ప్రభావం మాత్రమే చూపుతాయి. తెగులు స్థానం తెలియదు.")}</p>
             </div>}
             {finished&&<div className="tools repeat">
@@ -350,7 +372,8 @@ function Dashboard({setLang}:{setLang:(v:number)=>void}){
       {page===4&&<History/>}
       {page===5&&<Community draft={draft} setDraft={setDraft}/>}
       {finished&&!awaitingCrop&&<div hidden={!checking} key={crop+planKey}>{result&&lang===0?<ReportDetails result={result}/>:<SymptomChecks/>}</div>}
-      <p className="privacy"><Icon name="lock"/>{t("Photos stay on this computer. History is saved only when you choose.|फोटो इसी कंप्यूटर पर रहती हैं। इतिहास केवल आपके चुनने पर सहेजा जाता है।|ఫోటోలు ఈ కంప్యూటర్‌లోనే ఉంటాయి. మీరు ఎంచుకున్నప్పుడే చరిత్ర భద్రపడుతుంది.")}</p>
+      <p className="privacy"><Icon name="lock"/>{t("Photos stay on this device. History is saved only when you choose.|फोटो इसी डिवाइस पर रहती हैं। इतिहास केवल आपके चुनने पर सहेजा जाता है।|ఫోటోలు ఈ పరికరంలోనే ఉంటాయి. మీరు ఎంచుకున్నప్పుడే చరిత్ర భద్రపడుతుంది.")}</p>
+      {hosted&&<p className="privacy"><a href="/notices.txt" rel="noreferrer" target="_blank">Sources &amp; licenses</a></p>}
     </main>
   </>;
 }

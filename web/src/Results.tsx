@@ -1,4 +1,5 @@
 import { useState } from "react";
+import {appRequest} from "./service";
 import { Examples, Management, type Condition } from "./FieldGuide";
 
 type Reference = { source: string; url: string };
@@ -174,7 +175,7 @@ export function ReportDetails({ result }: { result: Analysis }) {
   async function feedback(helpful: boolean) {
     setVote("sending");
     try {
-      const response = await fetch("/feedback?mode=" + result.mode, {
+      const response = await appRequest("/feedback?mode=" + result.mode, {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ label: first.label, model_version: result.model_version, helpful }),
         signal: AbortSignal.timeout(6000),

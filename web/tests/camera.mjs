@@ -25,7 +25,8 @@ try {
   page.on("pageerror",e=>errors.push(e.message));
   const calls=[];
   page.on("request",r=>{if(r.method()==="POST")calls.push(new URL(r.url()).pathname)});
-  page.setDefaultTimeout(18000);
+  const hosted=!!process.env.LEAFLENS_SITE;
+  page.setDefaultTimeout(hosted?90000:18000);
   const click=name=>page.getByRole("button",{name,exact:true}).click();
   const snapshot=async name=>{
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
@@ -33,7 +34,7 @@ try {
     if(process.env.LEAFLENS_SCREENSHOTS)
       await page.screenshot({path:path.join(process.env.LEAFLENS_SCREENSHOTS,name+width+".png")});
   };
-  await page.addInitScript(()=>{
+  await page.addInitScript(hosted=>{
     window.tracks=[];
     window.leaf="Potato___Early_blight";
     window.denied=false;
@@ -44,10 +45,12 @@ try {
       canvas.width=canvas.height=512;
       const ctx=canvas.getContext("2d");
       const image=new Image();
-      image.src="/example/"+encodeURIComponent(window.leaf);
+      const photos=hosted?(await (await fetch("/leaf/catalog.json")).json()).photos:null;
+      const src=name=>photos?photos[name]:"/example/"+encodeURIComponent(name);
+      image.src=src(window.leaf);
       await image.decode();
       window.switchLeaf=async name=>{
-        image.src="/example/"+encodeURIComponent(name);
+        image.src=src(name);
         await image.decode();
       };
       function paint(){
@@ -61,8 +64,8 @@ try {
       const tick=setInterval(()=>{if(track.readyState==="ended")clearInterval(tick);else paint()},80);
       return stream;
     };
-  });
-  await page.goto("http://127.0.0.1:8000/");
+  },hosted);
+  await page.goto(process.env.LEAFLENS_SITE||"http://127.0.0.1:8000/");
   await page.getByText("Model ready").waitFor();
   await page.getByText(/14 crops/).waitFor();
   const noStream=()=>page.waitForFunction(()=>window.tracks.length>0&&window.tracks.every(t=>t.readyState==="ended"));
@@ -86,7 +89,7 @@ try {
   await page.getByText(/Three frames agree/).waitFor();
   await noStream();
   await snapshot("stable");
-  assert.deepEqual(calls,Array(width===1280?4:3).fill("/identify"));
+  assert.deepEqual(calls,hosted?[]:Array(width===1280?4:3).fill("/identify"));
   await click("Confirm crop & view actions");
   await page.locator("h1").filter({hasText:"Early blight"}).waitFor();
   await page.getByRole("heading",{name:"What to do next"}).waitFor();
@@ -100,7 +103,7 @@ try {
   await page.getByLabel("Camera model").selectOption("field");
   await page.getByText(/Three frames agree/).waitFor();
   await noStream();
-  assert.deepEqual(calls.slice(-3),Array(3).fill("/predict"));
+  assert.deepEqual(calls.slice(-3),hosted?[]:Array(3).fill("/predict"));
   await click("View report & actions");
   await page.locator("h1").filter({hasText:/Possible leaf stress|Check another leaf/}).waitFor();
   assert.equal(await page.locator("input:checked").count(),0);

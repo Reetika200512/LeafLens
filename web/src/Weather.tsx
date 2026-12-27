@@ -1,10 +1,11 @@
 import {useState} from "react";
+import {appRequest} from "./service";
 import {useText,offline} from "./lang";
 type Place={name:string; latitude:number; longitude:number};
 type Day={date:string; high:number; low:number; rain:number; et:number; humid_hours:number; hutton:boolean};
 export type Forecast={name:string; days:Day[]; et:number; rain:number};
 export async function jsonRequest<T>(url:string, body?:unknown):Promise<T> {
-  const response=await fetch(url,{signal:AbortSignal.timeout(17000),cache:"no-store",
+  const response=await appRequest(url,{signal:AbortSignal.timeout(17000),cache:"no-store",
     ...(body===undefined?{}:{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)})});
   if(!response.ok)throw Error("Unavailable");
   return response.json();
